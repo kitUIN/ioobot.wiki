@@ -5,11 +5,9 @@ PS：测试环境:
 - OPQBOT 6.0.0  
 
 **1.下载项目或者克隆**  
-
 - `git clone https://github.com/kitUIN/ioobot.git`
 - 配置环境  
 - `pip3 install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple`
-
 **2.填写配置文件**  
 文件`config.json`
 ```
@@ -21,10 +19,19 @@ PS：测试环境:
   "log": false,                 #[botoy]日志
   "log_file": false,            #[botoy]日志输出
   "superAdmin": 0,              #[权限模块]超级管理员（必填）
-  "Version": "v2.0.0",          #版本
-  "path": "",                   #[setu模块]本地图片
+  "path": "",                   #[setu模块]本地图片地址
   "LoliconAPIKey": "",          #[setu模块]LOLICON的apikey
-  "version": {                  #版本内容
+  "SauceNAOKEY": "",            #[识图姬]SauceNAO的访问key
+  "search_proxies": false,      #[识图姬]代理开关
+  "netease": false,             #[网易云vip解析]开关
+  "netease_username": "",       #[网易云vip解析]账号
+  "netease_password": "",       #[网易云vip解析]密码
+  "pixiv": false,               #[pixiv]开关(需要梯子)
+  "pixiv_username": "",         #[pixiv]账号
+  "pixiv_password": "",         #[pixiv]密码
+  "bilibili": false,            #[bilibili]开关
+  "bilibili_username": "",      #[bilibili]账号
+  "bilibili_password": ""       #[bilibili]密码
   }
 }
 ```
